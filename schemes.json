@@ -1,0 +1,23 @@
+{
+    "background": "#000000",
+    "black": "#808080",
+    "blue": "#0000FF",
+    "brightBlack": "#808080",
+    "brightBlue": "#0000FF",
+    "brightCyan": "#00FFFF",
+    "brightGreen": "#00FF00",
+    "brightPurple": "#FF00FF",
+    "brightRed": "#FF0000",
+    "brightWhite": "#FFFFFF",
+    "brightYellow": "#FFFF00",
+    "cursorColor": "#FFFFFF",
+    "cyan": "#00FFFF",
+    "foreground": "#C0C0C0",
+    "green": "#00FF00",
+    "name": "Vintage (modified)",
+    "purple": "#FF00FF",
+    "red": "#FF0000",
+    "selectionBackground": "#FFFFFF",
+    "white": "#FFFFFF",
+    "yellow": "#FFFF00"
+}
